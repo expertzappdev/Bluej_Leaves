@@ -1,4 +1,4 @@
-export const leavePrograms = {
+export const responsibility = {
   California: {
     small: [
       {

@@ -1,13 +1,13 @@
 import logo from './logo.svg';
 import './App.css';
-import Navbar from './component/Navbar';
+import Navbar from './component/Navbar/Navbar';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
-import Home from './pages/Home';
-import Dashboard from './pages/Dashboard';
-import LeaveDetails from './component/LeaveDetails';
-import ComplianceComponent from './pages/Responsibility';
-import KnowDetails from './component/KnowDetails';
-import AnotherStateCheck from './pages/AnotherStateCheck';
+import Home from './pages/Home/Home';
+import Dashboard from './pages/Dashboard/Dashboard';
+import LeaveDetails from './pages/LeaveDetail/LeaveDetails';
+import ComplianceComponent from './pages/Responsibility/Responsibility';
+import KnowDetails from './pages/knowDetails/KnowDetails';
+import AnotherStateCheck from './pages/AnotherState/AnotherStateCheck';
 function App() {
   
   return (
